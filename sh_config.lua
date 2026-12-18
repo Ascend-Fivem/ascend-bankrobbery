@@ -14,7 +14,7 @@ Config = Config or {}
 --- @param amount number | nil
 --- @return boolean
 function Config.HasItem(items, amount)
-    return QBCore.Functions.HasItem(items, amount)
+    return Ascend.Functions.HasItem(items, amount)
 end
 
 Config.PowerStations = {
