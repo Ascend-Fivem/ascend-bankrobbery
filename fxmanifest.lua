@@ -9,6 +9,7 @@ version '1.0.0'
 ui_page 'html/index.html'
 
 shared_scripts {
+    '@ascend-base/bridge/qb/names.lua', -- keep first
     'sh_config.lua', -- Shared config
     '@ascend-base/shared/locale.lua',
     'locales/en.lua',
@@ -36,3 +37,5 @@ files {
 }
 
 dependency 'PolyZone'
+
+provide 'qb-bankrobbery'
